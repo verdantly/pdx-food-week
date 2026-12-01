@@ -418,9 +418,9 @@ window.UPCOMING_FOOD_WEEKS = [
     id: "dumpling-2027",
     name: "Dumpling Week 2027",
     organizer: "The Oregonian",
-    dates: "Mid February 2027",
-    startDate: "2027-02-14",
-    endDate: "2027-02-20",
+    dates: "February 1–10, 2027",
+    startDate: "2027-02-01",
+    endDate: "2027-02-10",
     pricePills: ["$12–$15 dumplings"],
     color: "#8E24AA",
     colorDark: "#5C007A",
@@ -434,7 +434,7 @@ window.UPCOMING_FOOD_WEEKS = [
     faqs: [
       {
         question: "When is Portland Dumpling Week 2027?",
-        answer: "Portland Dumpling Week 2027 is anticipated for mid-February 2027, highlighting diverse cultural dumpling traditions all across the Portland metropolitan area."
+        answer: "Portland Dumpling Week 2027 takes place February 1–10, 2027, highlighting diverse cultural dumpling traditions all across the Portland metropolitan area."
       },
       {
         question: "Who organizes Portland Dumpling Week?",
