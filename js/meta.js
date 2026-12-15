@@ -379,6 +379,42 @@ window.UPCOMING_FOOD_WEEKS = [
     ]
   },
   {
+    id: "soup-2027",
+    name: "PDX Soup Week 2027",
+    organizer: "The Actual Portland",
+    dates: "January 18–24, 2027",
+    startDate: "2027-01-18",
+    endDate: "2027-01-24",
+    pricePills: ["$10 soups"],
+    color: "#E65100",
+    colorDark: "#BF360C",
+    colorLight: "#FFE0B2",
+    colorPale: "#FFF3E0",
+    emoji: "🥣",
+    url: "https://www.theactualportland.com/pdxsoupweek",
+    aboutTitle: "What is PDX Soup Week 2027?",
+    aboutText: "PDX Soup Week, organized by The Actual Portland, celebrates Portland's soup culture with comforting bowls, broths, ramen, chowders, and inventive seasonal soups from local restaurants and food carts for $10.",
+    description: "PDX Soup Week 2027 guide: Dates (January 18–24, 2027), $10 specialty soups, participating Portland restaurants, and interactive crawl map.",
+    faqs: [
+      {
+        question: "When is PDX Soup Week 2027?",
+        answer: "PDX Soup Week 2027 takes place January 18–24, 2027 at participating restaurants and food carts across Portland, Oregon."
+      },
+      {
+        question: "Who organizes PDX Soup Week?",
+        answer: "PDX Soup Week is organized by The Actual Portland (theactualportland.com/pdxsoupweek)."
+      },
+      {
+        question: "How much are soups during PDX Soup Week?",
+        answer: "Featured specialty soups are priced at $10 each at participating locations."
+      },
+      {
+        question: "Where can I find the 2027 PDX Soup Week map and menus?",
+        answer: "PDX Food Week will publish the full list of participating spots, photos, dietary tags, and interactive crawl route maps as soon as The Actual Portland releases the official 2027 lineup."
+      }
+    ]
+  },
+  {
     id: "wiener-2027",
     name: "Wiener Week 2027",
     organizer: "Portland Mercury",
