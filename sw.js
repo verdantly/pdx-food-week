@@ -1,12 +1,12 @@
 const TILE_CACHE_NAME = 'pdxfw-tiles-v1';
-const CACHE_NAME = 'pdxfw-cache-af918e70';
+const CACHE_NAME = 'pdxfw-cache-0199476e';
 
 const LOCAL_ASSETS = [
   './',
   'index.html',
-  'css/style.css?v=af918e70',
-  'js/app.js?v=af918e70',
-  'js/meta.js?v=af918e70',
+  'css/style.css?v=0199476e',
+  'js/app.js?v=0199476e',
+  'js/meta.js?v=0199476e',
   'js/modules/auth.js',
   'js/modules/cards.js',
   'js/modules/crawl.js',

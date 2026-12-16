@@ -8415,6 +8415,8 @@ body:has(.detail-overlay.open) #back-to-top-btn {
 
 .beli-modal-card {
   max-width: 540px;
+  border-radius: 0 !important;
+  padding: 0 !important;
 }
 
 .beli-modal-header {
@@ -8837,6 +8839,8 @@ body:has(.detail-overlay.open) #back-to-top-btn {
 
 .onboarding-modal-card {
   max-width: 480px;
+  border-radius: 0 !important;
+  padding: 0 !important;
 }
 
 .onboarding-intro {

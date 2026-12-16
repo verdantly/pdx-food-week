@@ -69,7 +69,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="css/style.css?v=af918e70" />
+  <link rel="stylesheet" href="css/style.css?v=0199476e" />
   <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -2005,17 +2005,17 @@
   </nav>
 
   <!-- ── Beli-Style Dish Rating Modal ── -->
-  <div id="beli-rating-modal" class="crawl-modal-overlay" role="dialog" aria-modal="true"
+  <div id="beli-rating-modal" class="filter-drawer-overlay" role="dialog" aria-modal="true"
     aria-labelledby="beli-modal-title" onclick="if(event.target===this)App.closeRatingModal()">
-    <div class="crawl-modal-card beli-modal-card" onclick="event.stopPropagation()">
+    <div class="filter-drawer modal-sheet-card beli-modal-card" onclick="event.stopPropagation()">
       <div id="beli-modal-content"></div>
     </div>
   </div>
 
   <!-- ── What's New Feature Announcement Modal ── -->
-  <div id="whats-new-modal" class="crawl-modal-overlay" role="dialog" aria-modal="true"
+  <div id="whats-new-modal" class="filter-drawer-overlay" role="dialog" aria-modal="true"
     aria-labelledby="whats-new-title" onclick="if(event.target===this)App.closeWhatsNewModal()">
-    <div class="crawl-modal-card onboarding-modal-card" onclick="event.stopPropagation()">
+    <div class="filter-drawer modal-sheet-card onboarding-modal-card" onclick="event.stopPropagation()">
       <div class="beli-modal-header">
         <div class="beli-modal-heading">
           <div class="beli-modal-restaurant">What’s New</div>
@@ -2023,7 +2023,7 @@
         </div>
         <button type="button" class="beli-close-btn" onclick="App.closeWhatsNewModal()" aria-label="Close What's New">&times;</button>
       </div>
-      <div class="beli-modal-body">
+      <div class="beli-modal-body modal-body-scroll">
         <p class="onboarding-intro">Track every dish you try across Portland’s food weeks and see what the community loves most.</p>
         <ul class="whats-new-feature-list">
           <li>
@@ -2054,9 +2054,9 @@
   </div>
 
   <!-- ── Ranking Tutorial Modal ── -->
-  <div id="rating-tutorial-modal" class="crawl-modal-overlay" role="dialog" aria-modal="true"
+  <div id="rating-tutorial-modal" class="filter-drawer-overlay" role="dialog" aria-modal="true"
     aria-labelledby="rating-tutorial-title" onclick="if(event.target===this)App.closeRatingTutorialModal(false)">
-    <div class="crawl-modal-card onboarding-modal-card" onclick="event.stopPropagation()">
+    <div class="filter-drawer modal-sheet-card onboarding-modal-card" onclick="event.stopPropagation()">
       <div class="beli-modal-header">
         <div class="beli-modal-heading">
           <div class="beli-modal-restaurant">Quick Guide</div>
@@ -2064,7 +2064,7 @@
         </div>
         <button type="button" class="beli-close-btn" onclick="App.closeRatingTutorialModal(false)" aria-label="Close tutorial">&times;</button>
       </div>
-      <div class="beli-modal-body">
+      <div class="beli-modal-body modal-body-scroll">
         <ol class="tutorial-steps">
           <li>
             <span class="tutorial-step-num">1</span>
@@ -2100,8 +2100,8 @@
   <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-analytics-compat.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
-  <script src="js/meta.js?v=af918e70"></script>
-  <script type="module" src="js/app.js?v=af918e70"></script>
+  <script src="js/meta.js?v=0199476e"></script>
+  <script type="module" src="js/app.js?v=0199476e"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let refreshing = false;
