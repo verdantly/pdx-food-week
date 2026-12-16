@@ -123,6 +123,8 @@ const STORAGE_KEY_WEEK_FILTERS = 'pdxfw_week_filters_v1';
 const STORAGE_KEY_NOTIF_PREFS = 'pdxfw_notif_prefs_v1';
 const STORAGE_KEY_VISITED = 'pdxfw_visited_v1';
 const STORAGE_KEY_RATINGS = 'pdxfw_ratings_v1';
+const STORAGE_KEY_WHATS_NEW = 'pdxfw_whats_new_version_v1';
+const STORAGE_KEY_RATING_TUTORIAL = 'pdxfw_rating_tutorial_seen_v1';
 
 export function loadState() {
   try {
@@ -426,4 +428,32 @@ export function getCommunityDishRating(dishId, weekId) {
   const entry = weekMap[id] || weekMap[String(id)];
   if (!entry || !entry.count) return null;
   return entry;
+}
+
+export function hasSeenWhatsNew(version) {
+  try {
+    return localStorage.getItem(STORAGE_KEY_WHATS_NEW) === String(version);
+  } catch (e) {
+    return false;
+  }
+}
+
+export function markWhatsNewSeen(version) {
+  try {
+    localStorage.setItem(STORAGE_KEY_WHATS_NEW, String(version));
+  } catch (e) { }
+}
+
+export function hasSeenRatingTutorial() {
+  try {
+    return localStorage.getItem(STORAGE_KEY_RATING_TUTORIAL) === '1';
+  } catch (e) {
+    return false;
+  }
+}
+
+export function markRatingTutorialSeen() {
+  try {
+    localStorage.setItem(STORAGE_KEY_RATING_TUTORIAL, '1');
+  } catch (e) { }
 }

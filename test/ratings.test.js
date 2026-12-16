@@ -77,8 +77,19 @@ const {
   getWeekRatingsMap,
   getUserDishRating,
   isDishTried,
-  getCommunityDishRating
+  getCommunityDishRating,
+  hasSeenWhatsNew,
+  markWhatsNewSeen,
+  hasSeenRatingTutorial,
+  markRatingTutorialSeen
 } = await import('../js/modules/state.js');
+
+const {
+  WHATS_NEW_VERSION,
+  maybeShowWhatsNew,
+  closeWhatsNewModal,
+  closeRatingTutorialModal
+} = await import('../js/modules/onboarding.js');
 
 const {
   getBeliBadgeClass,
@@ -131,6 +142,7 @@ beforeEach(() => {
   State.selectedDish = null;
   window.RESTAURANTS = SAMPLE_RESTAURANTS;
   window.db = null;
+  markRatingTutorialSeen();
   closeRatingModal();
 });
 
@@ -411,5 +423,34 @@ describe('Privacy Policy & Terms of Use Disclosures', () => {
     expect(terms).toContain('manipulate');
 
     expect(deployment).toContain('week_user_ratings');
+  });
+});
+
+describe('Onboarding & Tutorial Modals', () => {
+  it('shows What’s New once per version and persists dismissal', () => {
+    expect(hasSeenWhatsNew(WHATS_NEW_VERSION)).toBe(false);
+    expect(maybeShowWhatsNew()).toBe(true);
+    expect(document.getElementById('whats-new-modal').classList.contains('open')).toBe(true);
+
+    closeWhatsNewModal();
+    expect(hasSeenWhatsNew(WHATS_NEW_VERSION)).toBe(true);
+    expect(document.getElementById('whats-new-modal').classList.contains('open')).toBe(false);
+    expect(maybeShowWhatsNew()).toBe(false);
+  });
+
+  it('shows Ranking Tutorial on first rating visit and proceeds to rating modal on dismissal', () => {
+    store.delete('pdxfw_rating_tutorial_seen_v1');
+    State.user = { uid: 'u1' };
+    window.App = { openRatingModal };
+
+    expect(hasSeenRatingTutorial()).toBe(false);
+    expect(openRatingModal(101, 'burger-2026')).toBe(false);
+    expect(document.getElementById('rating-tutorial-modal').classList.contains('open')).toBe(true);
+    expect(document.getElementById('beli-rating-modal').classList.contains('open')).toBe(false);
+
+    closeRatingTutorialModal(true);
+    expect(hasSeenRatingTutorial()).toBe(true);
+    expect(document.getElementById('rating-tutorial-modal').classList.contains('open')).toBe(false);
+    expect(document.getElementById('beli-rating-modal').classList.contains('open')).toBe(true);
   });
 });

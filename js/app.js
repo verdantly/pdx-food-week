@@ -55,6 +55,10 @@ import {
   handleComparisonChoice, handleComparisonTie, startRerateFlow,
   removeDishRating
 } from './modules/ratings.js';
+import {
+  maybeShowWhatsNew, openWhatsNewModal, closeWhatsNewModal,
+  openRatingTutorialModal, closeRatingTutorialModal
+} from './modules/onboarding.js';
 import { refreshDetailRatingUI } from './modules/ui.js';
 
 // Firebase init reference
@@ -2122,6 +2126,7 @@ function init() {
       openDetail(parseInt(initialDishId, 10), true);
     }
   });
+  setTimeout(() => maybeShowWhatsNew(), 900);
 }
 
 function toggleSavedMoreMenu(e) {
@@ -2332,7 +2337,11 @@ const App = {
   removeDishRating,
   refreshDetailRatingUI,
   subscribeToWeekRatings,
-  syncPublicWeekRatings
+  syncPublicWeekRatings,
+  openWhatsNewModal,
+  closeWhatsNewModal,
+  openRatingTutorialModal,
+  closeRatingTutorialModal
 };
 
 if (typeof window !== 'undefined') {

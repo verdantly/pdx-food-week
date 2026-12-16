@@ -6,8 +6,10 @@ import {
   normalizeRatingDishId,
   getWeekRatingsMap,
   getUserDishRating,
-  getCommunityDishRating
+  getCommunityDishRating,
+  hasSeenRatingTutorial
 } from './state.js';
+import { openRatingTutorialModal } from './onboarding.js';
 import {
   esc,
   showToast,
@@ -218,6 +220,16 @@ export function openRatingModal(dishId, weekId) {
   const dish = findDishById(dishId, wid);
   if (!dish || !wid) {
     showToast('Dish details unavailable right now.');
+    return false;
+  }
+
+  if (
+    !hasSeenRatingTutorial() &&
+    typeof document !== 'undefined' &&
+    document.getElementById &&
+    document.getElementById('rating-tutorial-modal')
+  ) {
+    openRatingTutorialModal(dish.id, wid);
     return false;
   }
 

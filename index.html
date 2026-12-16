@@ -69,7 +69,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="css/style.css?v=15d9ad34" />
+  <link rel="stylesheet" href="css/style.css?v=af918e70" />
   <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1369,6 +1369,12 @@
       </div>
 
       <div class="modal-body-scroll more-modal-body" style="padding: 0 0 8px;">
+        <div class="more-section" style="padding: 8px 16px 0;">
+          <button type="button" class="more-action-btn" style="width: 100%; justify-content: flex-start; gap: 10px;" onclick="App.closeMoreModal(); App.openWhatsNewModal();">
+            <span aria-hidden="true">✨</span>
+            <span>What’s New — Dish Ratings</span>
+          </button>
+        </div>
         <!-- Food Week Switcher Section -->
         <div class="more-section">
           <div class="more-section-header">
@@ -2006,6 +2012,87 @@
     </div>
   </div>
 
+  <!-- ── What's New Feature Announcement Modal ── -->
+  <div id="whats-new-modal" class="crawl-modal-overlay" role="dialog" aria-modal="true"
+    aria-labelledby="whats-new-title" onclick="if(event.target===this)App.closeWhatsNewModal()">
+    <div class="crawl-modal-card onboarding-modal-card" onclick="event.stopPropagation()">
+      <div class="beli-modal-header">
+        <div class="beli-modal-heading">
+          <div class="beli-modal-restaurant">What’s New</div>
+          <h3 class="beli-modal-title" id="whats-new-title">Rate Dishes &amp; See Community Scores</h3>
+        </div>
+        <button type="button" class="beli-close-btn" onclick="App.closeWhatsNewModal()" aria-label="Close What's New">&times;</button>
+      </div>
+      <div class="beli-modal-body">
+        <p class="onboarding-intro">Track every dish you try across Portland’s food weeks and see what the community loves most.</p>
+        <ul class="whats-new-feature-list">
+          <li>
+            <span class="whats-new-icon" aria-hidden="true">🏆</span>
+            <div>
+              <strong>Beli-Style 0–10 Ranking</strong>
+              <span>Sign in and tap <em>Rate / Tried</em> on any dish to rank it head-to-head against others you’ve tried that week.</span>
+            </div>
+          </li>
+          <li>
+            <span class="whats-new-icon" aria-hidden="true">📊</span>
+            <div>
+              <strong>Anonymous Community Scores</strong>
+              <span>See the average score and rating count on dish cards and sort by <em>Highest Rated</em>.</span>
+            </div>
+          </li>
+          <li>
+            <span class="whats-new-icon" aria-hidden="true">🔖</span>
+            <div>
+              <strong>Auto-Saved to Your List</strong>
+              <span>Every dish you rate is automatically saved to your personal list so you never lose track.</span>
+            </div>
+          </li>
+        </ul>
+        <button type="button" class="btn beli-done-btn" onclick="App.closeWhatsNewModal()">Got it, let’s explore!</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Ranking Tutorial Modal ── -->
+  <div id="rating-tutorial-modal" class="crawl-modal-overlay" role="dialog" aria-modal="true"
+    aria-labelledby="rating-tutorial-title" onclick="if(event.target===this)App.closeRatingTutorialModal(false)">
+    <div class="crawl-modal-card onboarding-modal-card" onclick="event.stopPropagation()">
+      <div class="beli-modal-header">
+        <div class="beli-modal-heading">
+          <div class="beli-modal-restaurant">Quick Guide</div>
+          <h3 class="beli-modal-title" id="rating-tutorial-title">How Dish Ranking Works</h3>
+        </div>
+        <button type="button" class="beli-close-btn" onclick="App.closeRatingTutorialModal(false)" aria-label="Close tutorial">&times;</button>
+      </div>
+      <div class="beli-modal-body">
+        <ol class="tutorial-steps">
+          <li>
+            <span class="tutorial-step-num">1</span>
+            <div>
+              <strong>Pick a tier</strong>
+              <span>Choose <em>Liked it!</em>, <em>It was fine</em>, or <em>Didn’t like it</em>.</span>
+            </div>
+          </li>
+          <li>
+            <span class="tutorial-step-num">2</span>
+            <div>
+              <strong>Compare head-to-head</strong>
+              <span>We’ll ask a few quick “Which did you prefer?” matchups against dishes you’ve already ranked this week.</span>
+            </div>
+          </li>
+          <li>
+            <span class="tutorial-step-num">3</span>
+            <div>
+              <strong>Get your 0–10 score</strong>
+              <span>Your score updates automatically as you rank more dishes and contributes anonymously to the Community Score.</span>
+            </div>
+          </li>
+        </ol>
+        <button type="button" class="btn beli-done-btn" onclick="App.closeRatingTutorialModal(true)">Got it, let’s rate!</button>
+      </div>
+    </div>
+  </div>
+
   <!-- ── Scripts ── -->
   <!-- Firebase -->
   <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-app-compat.js"></script>
@@ -2013,8 +2100,8 @@
   <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-analytics-compat.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
-  <script src="js/meta.js?v=15d9ad34"></script>
-  <script type="module" src="js/app.js?v=15d9ad34"></script>
+  <script src="js/meta.js?v=af918e70"></script>
+  <script type="module" src="js/app.js?v=af918e70"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let refreshing = false;

@@ -8829,4 +8829,85 @@ body:has(.detail-overlay.open) #back-to-top-btn {
   flex-wrap: wrap;
 }
 
+/* ── Onboarding & Tutorial Modals ── */
+#whats-new-modal,
+#rating-tutorial-modal {
+  z-index: 3050;
+}
+
+.onboarding-modal-card {
+  max-width: 480px;
+}
+
+.onboarding-intro {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-70);
+}
+
+.whats-new-feature-list,
+.tutorial-steps {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.whats-new-feature-list li,
+.tutorial-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--cream);
+  border: 1px solid var(--border);
+}
+
+.whats-new-icon {
+  font-size: 22px;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+.tutorial-step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--pizza);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.whats-new-feature-list li div,
+.tutorial-steps li div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.whats-new-feature-list li strong,
+.tutorial-steps li strong {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.whats-new-feature-list li span,
+.tutorial-steps li span {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-70);
+}
+
 
