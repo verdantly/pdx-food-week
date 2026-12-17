@@ -8248,6 +8248,10 @@ body:has(.detail-overlay.open) #back-to-top-btn {
   padding: 2px 7px;
 }
 
+.beli-badge-value {
+  font-family: var(--font-body);
+}
+
 .beli-badge-prefix,
 .beli-badge-suffix {
   font-family: var(--font-body);
