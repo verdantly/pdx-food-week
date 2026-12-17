@@ -25,7 +25,7 @@ export function buildDetailRatingSummaryHTML(r) {
 
   const personalHTML = userRating
     ? `<div class="sheet-rating-row is-personal">
-         <span class="sheet-rating-label">Your Beli Rank</span>
+         <span class="sheet-rating-label">Your Rank</span>
          <span class="sheet-rating-value">
            ${renderBeliBadgeHTML(userRating.score)}
            <span class="sheet-rating-meta">${esc(getTierLabel(userRating.tier))} &middot; #${userRating.rankIndex + 1} of ${userRating.tierTotal}</span>

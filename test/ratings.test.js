@@ -401,7 +401,7 @@ describe('Sorting, Card Badges & Detail Summary Rendering', () => {
     const summaryHTML = buildDetailRatingSummaryHTML(dish);
     expect(summaryHTML).toContain('Community Score');
     expect(summaryHTML).toContain('2 ratings');
-    expect(summaryHTML).toContain('Your Beli Rank');
+    expect(summaryHTML).toContain('Your Rank');
 
     const badge = renderBeliBadgeHTML(8.5);
     expect(badge).toContain('beli-good');
