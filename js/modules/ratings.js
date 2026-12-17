@@ -97,7 +97,7 @@ function renderRatingModal() {
             <strong>Liked it!</strong>
             <small>Standout dish worth recommending</small>
           </span>
-          <span class="beli-tier-arrow" aria-hidden="true">→</span>
+          <svg class="more-menu-row-arrow beli-tier-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6" /></svg>
         </button>
         <button type="button" class="beli-tier-btn tier-fine" onclick="App.selectRatingTier('fine')">
           <span class="beli-tier-indicator beli-fine">4.0–6.9</span>
@@ -105,7 +105,7 @@ function renderRatingModal() {
             <strong>It was fine</strong>
             <small>Solid, enjoyed parts of it</small>
           </span>
-          <span class="beli-tier-arrow" aria-hidden="true">→</span>
+          <svg class="more-menu-row-arrow beli-tier-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6" /></svg>
         </button>
         <button type="button" class="beli-tier-btn tier-disliked" onclick="App.selectRatingTier('disliked')">
           <span class="beli-tier-indicator beli-bad">1.0–3.9</span>
@@ -113,7 +113,7 @@ function renderRatingModal() {
             <strong>Didn't like it</strong>
             <small>Not for me this time</small>
           </span>
-          <span class="beli-tier-arrow" aria-hidden="true">→</span>
+          <svg class="more-menu-row-arrow beli-tier-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6" /></svg>
         </button>
       </div>
       ${existing ? `
