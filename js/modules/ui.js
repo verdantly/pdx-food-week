@@ -42,7 +42,7 @@ export function buildRateActionBtnContent(dishId, weekId) {
   if (userRating) {
     return `Tried &middot; ${userRating.score.toFixed(1)}`;
   }
-  return 'Rate / Tried';
+  return 'Rate';
 }
 
 export function refreshDetailRatingUI(dishId) {
