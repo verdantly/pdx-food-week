@@ -161,7 +161,7 @@ function renderRatingModal() {
       </div>
       <div class="beli-compare-secondary">
         <button type="button" class="beli-tie-btn" onclick="App.handleComparisonTie()">Too tough to call (About the same)</button>
-        <button type="button" class="beli-back-btn" onclick="App.startRerateFlow()">← Change tier</button>
+        <button type="button" class="beli-back-btn" onclick="App.startRerateFlow()" style="display: inline-flex; align-items: center; gap: 4px;"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6" /></svg> Change tier</button>
       </div>
     `;
   } else if (step === 'result') {
