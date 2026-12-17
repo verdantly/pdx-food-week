@@ -1370,9 +1370,13 @@
 
       <div class="modal-body-scroll more-modal-body" style="padding: 0 0 8px;">
         <div class="more-section" style="padding: 8px 16px 0;">
-          <button type="button" class="more-action-btn" style="width: 100%; justify-content: flex-start; gap: 10px;" onclick="App.closeMoreModal(); App.openWhatsNewModal();">
-            <span aria-hidden="true">✨</span>
-            <span>What’s New — Dish Ratings</span>
+          <button type="button" class="more-menu-row" onclick="App.closeMoreModal(); App.openWhatsNewModal();">
+            <div class="more-menu-row-icon" aria-hidden="true">✨</div>
+            <div class="more-menu-row-text">
+              <div class="more-menu-row-title">What’s New — Dish Ratings</div>
+              <div class="more-menu-row-sub">See how 0–10 dish ranking &amp; community scores work</div>
+            </div>
+            <svg class="more-menu-row-chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
           </button>
         </div>
         <!-- Food Week Switcher Section -->
