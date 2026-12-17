@@ -8433,6 +8433,10 @@ body:has(.detail-overlay.open) #back-to-top-btn {
   border-bottom: 1px solid var(--border);
 }
 
+.beli-modal-header .drawer-close {
+  flex-shrink: 0;
+}
+
 .beli-modal-heading {
   min-width: 0;
 }
