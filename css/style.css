@@ -8921,4 +8921,9 @@ body:has(.detail-overlay.open) #back-to-top-btn {
   color: var(--ink-70);
 }
 
+.more-whats-new-row {
+  background: var(--pizza-pale, rgba(232, 91, 56, 0.08));
+  border: 1.5px solid rgba(232, 91, 56, 0.35);
+}
+
 
