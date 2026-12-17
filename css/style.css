@@ -8382,9 +8382,9 @@ body:has(.detail-overlay.open) #back-to-top-btn {
 
 .sheet-rate-btn {
   flex: 1 1 100%;
-  background: var(--pizza);
-  color: #fff;
-  border: 1.5px solid var(--pizza);
+  background: var(--card-bg);
+  color: var(--ink);
+  border: 1.5px solid var(--border);
   display: inline-flex;
   align-items: center;
   justify-content: center;
