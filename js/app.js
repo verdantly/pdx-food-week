@@ -494,7 +494,7 @@ function switchWeek(weekId, fromPopState = false, targetDishId = null) {
   const mapStatsRow = document.getElementById('map-stats-row');
   if (mapStatsRow) mapStatsRow.style.display = 'none';
 
-  const sortLabelMap = { rating: 'Highest Rated', restaurant: 'Restaurant', dish: 'Dish', distance: 'Distance', id: 'Default' };
+  const sortLabelMap = { rating: 'Community Score', restaurant: 'Restaurant', dish: 'Dish', distance: 'Distance', id: 'Default' };
   const activeSortLabel = sortLabelMap[State.activeSort] || 'Restaurant';
   document.querySelectorAll('#sort-row button.filter-chip, #sort-section button.filter-chip').forEach(btn => {
     if (btn.textContent.includes(activeSortLabel)) {

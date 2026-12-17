@@ -372,6 +372,9 @@ describe('Sorting, Card Badges & Detail Summary Rendering', () => {
 
     const ids = getSaved().map(d => d.id);
     expect(ids).toEqual([104, 102, 101, 103]);
+
+    State.activeSavedFilters.add('rated');
+    expect(getSaved().map(d => d.id)).toEqual([104, 101]);
   });
 
   it('renders color-coded Beli badges on dish cards and detail summary without exposing user emails', () => {

@@ -1,5 +1,5 @@
 /* ── Data Helpers & Queries ── */
-import { State, isDishSaved, getDishKey, isDishViewedNew, getUserDishRating, getCommunityDishRating } from './state.js';
+import { State, isDishSaved, getDishKey, isDishViewedNew, getUserDishRating, getCommunityDishRating, isDishTried } from './state.js';
 import { haversineDistance, isRestaurantOpenOnDay, isRestaurantOpenNow } from './utils.js';
 
 function compareDishesByRating(a, b, preferPersonal = false) {
@@ -188,6 +188,7 @@ export function getSaved() {
     if (State.activeSavedFilters.has('pie') && !r.wholePie) return false;
     if (State.activeSavedFilters.has('spicy') && !r.spicy) return false;
     if (State.activeSavedFilters.has('new') && (!r.isNew || isDishViewedNew(r.id, r.weekId))) return false;
+    if (State.activeSavedFilters.has('rated') && !isDishTried(r.id, r.weekId || State.currentWeekId)) return false;
     if (State.savedSearchQuery) {
       const q = State.savedSearchQuery.toLowerCase();
       if (!(r.dish || '').toLowerCase().includes(q) &&

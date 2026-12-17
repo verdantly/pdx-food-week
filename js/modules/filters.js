@@ -301,6 +301,7 @@ export function renderSavedFilters() {
   if (hasUnviewedNew || State.activeSavedFilters.has('new')) {
     filters.push({ id: 'new', label: 'Recently Added' });
   }
+  filters.push({ id: 'rated', label: '★ Rated' });
   const container = document.getElementById('saved-filters');
   if (!container) return;
 
