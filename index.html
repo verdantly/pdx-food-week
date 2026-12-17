@@ -69,7 +69,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="css/style.css?v=c9d98a05" />
+  <link rel="stylesheet" href="css/style.css?v=39830eca" />
   <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1867,6 +1867,13 @@
           </div>
         </div>
 
+        <!-- What's New Link -->
+        <div class="account-section" style="padding-bottom: 8px; text-align: center;">
+          <button type="button" class="beli-secondary-link" onclick="App.closeAccountModal(); App.openWhatsNewModal();" style="font-size: 13px; color: var(--pizza); font-weight: 600;">
+            ✨ What’s New — Dish Ratings
+          </button>
+        </div>
+
         <!-- Guest Disclaimer / Footer Section -->
         <div class="account-section" style="padding-bottom: 0; text-align: center;">
           <div style="font-size: 12px; color: var(--ink-50); line-height: 1.5;">
@@ -2021,7 +2028,11 @@
           <div class="beli-modal-restaurant">What’s New</div>
           <h3 class="beli-modal-title" id="whats-new-title">Rate Dishes &amp; See Community Scores</h3>
         </div>
-        <button type="button" class="beli-close-btn" onclick="App.closeWhatsNewModal()" aria-label="Close What's New">&times;</button>
+        <button type="button" class="drawer-close" onclick="App.closeWhatsNewModal()" aria-label="Close What's New">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
       </div>
       <div class="beli-modal-body modal-body-scroll">
         <p class="onboarding-intro">Track every dish you try across Portland’s food weeks and see what the community loves most.</p>
@@ -2062,7 +2073,11 @@
           <div class="beli-modal-restaurant">Quick Guide</div>
           <h3 class="beli-modal-title" id="rating-tutorial-title">How Dish Ranking Works</h3>
         </div>
-        <button type="button" class="beli-close-btn" onclick="App.closeRatingTutorialModal(false)" aria-label="Close tutorial">&times;</button>
+        <button type="button" class="drawer-close" onclick="App.closeRatingTutorialModal(false)" aria-label="Close tutorial">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
       </div>
       <div class="beli-modal-body modal-body-scroll">
         <ol class="tutorial-steps">
@@ -2100,8 +2115,8 @@
   <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-analytics-compat.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
-  <script src="js/meta.js?v=c9d98a05"></script>
-  <script type="module" src="js/app.js?v=c9d98a05"></script>
+  <script src="js/meta.js?v=39830eca"></script>
+  <script type="module" src="js/app.js?v=39830eca"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let refreshing = false;

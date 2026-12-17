@@ -201,7 +201,11 @@ function renderRatingModal() {
         <div class="beli-modal-restaurant">${esc(dish.restaurant || 'Food Week Dish')}</div>
         <h3 class="beli-modal-title" id="beli-modal-title">${esc(dish.dish)}</h3>
       </div>
-      <button type="button" class="modal-close-btn beli-close-btn" onclick="App.closeRatingModal()" aria-label="Close rating modal">&times;</button>
+      <button type="button" class="drawer-close" onclick="App.closeRatingModal()" aria-label="Close rating modal">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
     </div>
     <div class="beli-modal-body">${bodyHTML}</div>
   `;
